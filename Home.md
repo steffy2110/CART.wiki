@@ -17,15 +17,15 @@ go the angular.json file and add the paths of Bootstrap CSS and JS files to the 
 
 ***
 
-``...``
-``"build": {``
-          ``...``
-            ``"styles": [``
-              ``"src/styles.scss",``
-              ``"node_modules/bootstrap/dist/css/bootstrap.min.css"``
-            ``],``
-            ``"scripts": [``
-              ``"node_modules/bootstrap/dist/js/bootstrap.min.js"``
+`...
+"build": {
+          ...
+            "styles": [
+              "src/styles.scss",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
+            ],
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.min.js"`
             ``]``
           ``}...``
 
