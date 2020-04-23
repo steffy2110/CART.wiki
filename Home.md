@@ -11,3 +11,5 @@ To generate a new project: `npx -p @angular/cli@8.0.0 ng new CART`
 
 * `npx ng serve --port 5000`
 _open your browser on http://localhost:5000/_
+
+* install bootstrap:`bootstrap@4.4.1` `npm install --save bootstrap`
