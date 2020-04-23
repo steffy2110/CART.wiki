@@ -8,4 +8,5 @@ Toolkit Essentials:
 * To work with multiple angular versions already existing in the system for work (that doesn't use cli), and to run ng commands without installing angular-cli globally so that personal project does not affect work projects - We will use npx before all usual ng commands eg npx ng --version instead of usual ng --version
 
 To generate a new project: `_npx -p @angular/cli@8.0.0 ng new CART_`
-
+`npx ng serve --port 5000`
+_open your browser on http://localhost:5000/_
