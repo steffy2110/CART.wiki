@@ -12,4 +12,28 @@ To generate a new project: `npx -p @angular/cli@8.0.0 ng new CART`
 * `npx ng serve --port 5000`
 _open your browser on http://localhost:5000/_
 
-* install bootstrap:`bootstrap@4.4.1` `npm install --save bootstrap`
+* install bootstrap:`bootstrap@4.4.1` 
+ `npm install --save bootstrap`
+go the angular.json file and add the paths of Bootstrap CSS and JS files to the styles and scripts arrays under the build target as follows:
+`...`
+`"build": {`
+          `"builder": "@angular-devkit/build-angular:browser",`
+          `"options": {`
+            `"outputPath": "dist/CART",`
+            `"index": "src/index.html",`
+            `"main": "src/main.ts",`
+            `"polyfills": "src/polyfills.ts",`
+            `"tsConfig": "tsconfig.app.json",`
+            `"aot": true,`
+            `"assets": [`
+              `"src/favicon.ico",`
+              `"src/assets"`
+            `],`
+            `"styles": [`
+              `"src/styles.scss",`
+              `"node_modules/bootstrap/dist/css/bootstrap.min.css"`
+            `],`
+            `"scripts": [`
+              `"node_modules/bootstrap/dist/js/bootstrap.min.js"`
+            `]`
+          `}...`
