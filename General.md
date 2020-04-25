@@ -31,3 +31,5 @@ go the angular.json file and add the paths of Bootstrap CSS and JS files to the 
           ``}...``
 
 ***
+
+*`material-design-icons@3.0.1`
