@@ -4,7 +4,7 @@ Toolkit Essentials:
 * node -v  `12.16.2`
 * npm - v `6.14.4`
 * `@angular/cli@9.1.2`
-*`material-design-icons@3.0.1`
+* **material-design-icons@3.0.1** : `npm install material-design-icons`
 * nvm is used to maintain different node versions in the system.
 * To work with multiple angular versions already existing in the system for work (that doesn't use cli), and to run ng commands without installing angular-cli globally so that personal project does not affect work projects - We will use npx before all usual ng commands eg npx ng --version instead of usual ng --version
 
